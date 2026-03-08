@@ -1,0 +1,6 @@
+# python packages require for automatically generate production files and publish on shared disk
+
+invoke
+tqdm
+polars
+
